@@ -1,6 +1,6 @@
 module http-test
 
-go 1.26.9
+go 1.27.0
 
 require github.com/bacalhau-project/bacalhau/pkg/executor/wasm/funcs/http/client v0.0.0
 
